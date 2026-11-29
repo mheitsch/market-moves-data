@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T13:49:56.848Z",
+  "generatedAt": "2026-11-29T13:55:38.965Z",
   "username": "MrMagoon",
-  "ytd": 38.75,
-  "ytdFormatted": "38.75%",
+  "ytd": 38.71,
+  "ytdFormatted": "38.71%",
   "positionCount": 25,
   "tickers": [
     "AMZN",
@@ -15,9 +15,9 @@
     "KNSA",
     "AMD",
     "SEZL",
-    "PCOR",
     "CAKE.US",
     "GCT",
+    "PCOR",
     "VEON",
     "APP",
     "EXEL",
@@ -26,8 +26,8 @@
     "TSM",
     "SNDK",
     "MU",
-    "GOOGL",
     "CPAY",
+    "GOOGL",
     "AVGO",
     "NVDA"
   ],
@@ -83,11 +83,6 @@
       "investedPct": 3.17
     },
     {
-      "ticker": "PCOR",
-      "name": "Procore Technologies Inc.",
-      "investedPct": 2.95
-    },
-    {
       "ticker": "CAKE.US",
       "name": "The Cheesecake Factory Inc",
       "investedPct": 2.95
@@ -95,6 +90,11 @@
     {
       "ticker": "GCT",
       "name": "GigaCloud Technology Inc",
+      "investedPct": 2.95
+    },
+    {
+      "ticker": "PCOR",
+      "name": "Procore Technologies Inc.",
       "investedPct": 2.95
     },
     {
@@ -138,13 +138,13 @@
       "investedPct": 1.81
     },
     {
-      "ticker": "GOOGL",
-      "name": "Alphabet Inc Class A",
+      "ticker": "CPAY",
+      "name": "Corpay Inc",
       "investedPct": 1.81
     },
     {
-      "ticker": "CPAY",
-      "name": "Corpay Inc",
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc Class A",
       "investedPct": 1.81
     },
     {
