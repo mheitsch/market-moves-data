@@ -1,33 +1,34 @@
 {
-  "generatedAt": "2026-11-29T13:55:38.965Z",
+  "generatedAt": "2026-11-30T16:29:59.150Z",
   "username": "MrMagoon",
-  "ytd": 38.71,
-  "ytdFormatted": "38.71%",
-  "positionCount": 25,
+  "ytd": 38.74,
+  "ytdFormatted": "38.74%",
+  "positionCount": 26,
   "tickers": [
     "AMZN",
     "ONC",
     "PLMR",
     "LLY",
+    "KNSA",
     "ETH",
     "REGN",
     "NFLX",
-    "KNSA",
-    "AMD",
-    "SEZL",
-    "CAKE.US",
-    "GCT",
-    "PCOR",
     "VEON",
+    "GCT",
+    "AMD",
     "APP",
+    "SEZL",
+    "ELF",
+    "CAKE.US",
+    "PCOR",
     "EXEL",
     "YOU",
-    "ELF",
     "TSM",
     "SNDK",
     "MU",
     "CPAY",
     "GOOGL",
+    "LAES",
     "AVGO",
     "NVDA"
   ],
@@ -53,6 +54,11 @@
       "investedPct": 6.02
     },
     {
+      "ticker": "KNSA",
+      "name": "Kiniksa Pharmaceuticals Ltd",
+      "investedPct": 5.67
+    },
+    {
       "ticker": "ETH",
       "name": "Ethereum",
       "investedPct": 5.52
@@ -68,9 +74,14 @@
       "investedPct": 4.7
     },
     {
-      "ticker": "KNSA",
-      "name": "Kiniksa Pharmaceuticals Ltd",
-      "investedPct": 4.46
+      "ticker": "VEON",
+      "name": "VEON Ltd",
+      "investedPct": 3.44
+    },
+    {
+      "ticker": "GCT",
+      "name": "GigaCloud Technology Inc",
+      "investedPct": 3.38
     },
     {
       "ticker": "AMD",
@@ -78,9 +89,19 @@
       "investedPct": 3.34
     },
     {
+      "ticker": "APP",
+      "name": "Applovin Corp",
+      "investedPct": 3.26
+    },
+    {
       "ticker": "SEZL",
       "name": "Sezzle Inc",
       "investedPct": 3.17
+    },
+    {
+      "ticker": "ELF",
+      "name": "elf Beauty Inc",
+      "investedPct": 3.08
     },
     {
       "ticker": "CAKE.US",
@@ -88,24 +109,9 @@
       "investedPct": 2.95
     },
     {
-      "ticker": "GCT",
-      "name": "GigaCloud Technology Inc",
-      "investedPct": 2.95
-    },
-    {
       "ticker": "PCOR",
       "name": "Procore Technologies Inc.",
       "investedPct": 2.95
-    },
-    {
-      "ticker": "VEON",
-      "name": "VEON Ltd",
-      "investedPct": 2.83
-    },
-    {
-      "ticker": "APP",
-      "name": "Applovin Corp",
-      "investedPct": 2.65
     },
     {
       "ticker": "EXEL",
@@ -116,11 +122,6 @@
       "ticker": "YOU",
       "name": "Clear Secure Inc",
       "investedPct": 2.47
-    },
-    {
-      "ticker": "ELF",
-      "name": "elf Beauty Inc",
-      "investedPct": 2.17
     },
     {
       "ticker": "TSM",
@@ -148,6 +149,11 @@
       "investedPct": 1.81
     },
     {
+      "ticker": "LAES",
+      "name": "Sealsq Corp",
+      "investedPct": 1.79
+    },
+    {
       "ticker": "AVGO",
       "name": "Broadcom Inc",
       "investedPct": 0.72
@@ -163,6 +169,6 @@
     "/user-info/people/MrMagoon/portfolio/live": 200,
     "/market-data/instruments": 200,
     "symbolSerialization": "comma",
-    "symbolsResolved": "25/25"
+    "symbolsResolved": "26/26"
   }
 }
