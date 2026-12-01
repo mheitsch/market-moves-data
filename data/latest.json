@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T16:29:59.150Z",
+  "generatedAt": "2026-12-01T23:24:47.082Z",
   "username": "MrMagoon",
-  "ytd": 38.74,
-  "ytdFormatted": "38.74%",
-  "positionCount": 26,
+  "ytd": 40.76,
+  "ytdFormatted": "40.76%",
+  "positionCount": 27,
   "tickers": [
     "AMZN",
     "ONC",
@@ -19,6 +19,7 @@
     "APP",
     "SEZL",
     "ELF",
+    "LAES",
     "CAKE.US",
     "PCOR",
     "EXEL",
@@ -28,15 +29,15 @@
     "MU",
     "CPAY",
     "GOOGL",
-    "LAES",
     "AVGO",
+    "BE",
     "NVDA"
   ],
   "positions": [
     {
       "ticker": "AMZN",
       "name": "Amazon.com Inc",
-      "investedPct": 9.97
+      "investedPct": 9.96
     },
     {
       "ticker": "ONC",
@@ -56,12 +57,12 @@
     {
       "ticker": "KNSA",
       "name": "Kiniksa Pharmaceuticals Ltd",
-      "investedPct": 5.67
+      "investedPct": 5.66
     },
     {
       "ticker": "ETH",
       "name": "Ethereum",
-      "investedPct": 5.52
+      "investedPct": 5.51
     },
     {
       "ticker": "REGN",
@@ -76,12 +77,12 @@
     {
       "ticker": "VEON",
       "name": "VEON Ltd",
-      "investedPct": 3.44
+      "investedPct": 3.43
     },
     {
       "ticker": "GCT",
       "name": "GigaCloud Technology Inc",
-      "investedPct": 3.38
+      "investedPct": 3.37
     },
     {
       "ticker": "AMD",
@@ -91,7 +92,7 @@
     {
       "ticker": "APP",
       "name": "Applovin Corp",
-      "investedPct": 3.26
+      "investedPct": 3.25
     },
     {
       "ticker": "SEZL",
@@ -101,7 +102,12 @@
     {
       "ticker": "ELF",
       "name": "elf Beauty Inc",
-      "investedPct": 3.08
+      "investedPct": 3.07
+    },
+    {
+      "ticker": "LAES",
+      "name": "Sealsq Corp",
+      "investedPct": 2.99
     },
     {
       "ticker": "CAKE.US",
@@ -149,14 +155,14 @@
       "investedPct": 1.81
     },
     {
-      "ticker": "LAES",
-      "name": "Sealsq Corp",
-      "investedPct": 1.79
-    },
-    {
       "ticker": "AVGO",
       "name": "Broadcom Inc",
       "investedPct": 0.72
+    },
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy Corp",
+      "investedPct": 0.64
     },
     {
       "ticker": "NVDA",
@@ -169,6 +175,6 @@
     "/user-info/people/MrMagoon/portfolio/live": 200,
     "/market-data/instruments": 200,
     "symbolSerialization": "comma",
-    "symbolsResolved": "26/26"
+    "symbolsResolved": "27/27"
   }
 }
