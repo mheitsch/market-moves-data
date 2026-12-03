@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T23:24:47.082Z",
+  "generatedAt": "2026-12-03T04:32:50.786Z",
   "username": "MrMagoon",
-  "ytd": 40.76,
-  "ytdFormatted": "40.76%",
+  "ytd": 43.24,
+  "ytdFormatted": "43.24%",
   "positionCount": 27,
   "tickers": [
     "AMZN",
@@ -20,8 +20,8 @@
     "SEZL",
     "ELF",
     "LAES",
-    "CAKE.US",
     "PCOR",
+    "CAKE.US",
     "EXEL",
     "YOU",
     "TSM",
@@ -110,13 +110,13 @@
       "investedPct": 2.99
     },
     {
-      "ticker": "CAKE.US",
-      "name": "The Cheesecake Factory Inc",
+      "ticker": "PCOR",
+      "name": "Procore Technologies Inc.",
       "investedPct": 2.95
     },
     {
-      "ticker": "PCOR",
-      "name": "Procore Technologies Inc.",
+      "ticker": "CAKE.US",
+      "name": "The Cheesecake Factory Inc",
       "investedPct": 2.95
     },
     {

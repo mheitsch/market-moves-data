@@ -1,7 +1,7 @@
 # eToro snapshot
 
-Generated: 2026-12-01T23:24:47.082Z
-YTD: 40.76%
+Generated: 2026-12-03T04:32:50.786Z
+YTD: 43.24%
 Positions: 27
 
 | Ticker | Name | Invested % |
@@ -21,8 +21,8 @@ Positions: 27
 | SEZL | Sezzle Inc | 3.17 |
 | ELF | elf Beauty Inc | 3.07 |
 | LAES | Sealsq Corp | 2.99 |
-| CAKE.US | The Cheesecake Factory Inc | 2.95 |
 | PCOR | Procore Technologies Inc. | 2.95 |
+| CAKE.US | The Cheesecake Factory Inc | 2.95 |
 | EXEL | Exelixis Inc | 2.59 |
 | YOU | Clear Secure Inc | 2.47 |
 | TSM | Taiwan Semiconductor Manufacturing Co Ltd - ADR | 1.92 |
