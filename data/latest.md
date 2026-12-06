@@ -1,6 +1,6 @@
 # eToro snapshot
 
-Generated: 2026-12-05T13:58:15.069Z
+Generated: 2026-12-06T14:08:35.489Z
 YTD: 45.79%
 Positions: 27
 
@@ -14,8 +14,8 @@ Positions: 27
 | LAES | Sealsq Corp | 5.55 |
 | REGN | Regeneron Pharmaceuticals Inc | 5.13 |
 | GCT | GigaCloud Technology Inc | 3.79 |
-| PCOR | Procore Technologies Inc. | 3.73 |
 | ELF | elf Beauty Inc | 3.73 |
+| PCOR | Procore Technologies Inc. | 3.73 |
 | VEON | VEON Ltd | 3.49 |
 | AMD | Advanced Micro Devices Inc | 3.39 |
 | APP | Applovin Corp | 3.3 |
