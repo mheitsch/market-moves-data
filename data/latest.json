@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T16:36:19.698Z",
+  "generatedAt": "2026-12-08T16:10:03.057Z",
   "username": "MrMagoon",
-  "ytd": 45.79,
-  "ytdFormatted": "45.79%",
+  "ytd": 41.63,
+  "ytdFormatted": "41.63%",
   "positionCount": 27,
   "tickers": [
     "ONC",
@@ -37,137 +37,137 @@
     {
       "ticker": "ONC",
       "name": "BeiGene Ltd-ADR",
-      "investedPct": 7.33
+      "investedPct": 7.09
     },
     {
       "ticker": "AMZN",
       "name": "Amazon.com Inc",
-      "investedPct": 6.79
+      "investedPct": 6.57
     },
     {
       "ticker": "PLMR",
       "name": "Palomar Holdings Inc",
-      "investedPct": 6.12
+      "investedPct": 5.92
     },
     {
       "ticker": "LLY",
       "name": "Eli Lilly & Co",
-      "investedPct": 6.11
+      "investedPct": 5.91
     },
     {
       "ticker": "KNSA",
       "name": "Kiniksa Pharmaceuticals Ltd",
-      "investedPct": 5.75
+      "investedPct": 5.56
     },
     {
       "ticker": "LAES",
       "name": "Sealsq Corp",
-      "investedPct": 5.55
+      "investedPct": 5.37
     },
     {
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals Inc",
-      "investedPct": 5.13
+      "investedPct": 4.96
     },
     {
       "ticker": "GCT",
       "name": "GigaCloud Technology Inc",
-      "investedPct": 3.79
+      "investedPct": 3.67
     },
     {
       "ticker": "ELF",
       "name": "elf Beauty Inc",
-      "investedPct": 3.73
+      "investedPct": 3.61
     },
     {
       "ticker": "PCOR",
       "name": "Procore Technologies Inc.",
-      "investedPct": 3.73
+      "investedPct": 3.61
     },
     {
       "ticker": "VEON",
       "name": "VEON Ltd",
-      "investedPct": 3.49
+      "investedPct": 3.37
     },
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices Inc",
-      "investedPct": 3.39
+      "investedPct": 3.28
     },
     {
       "ticker": "APP",
       "name": "Applovin Corp",
-      "investedPct": 3.3
+      "investedPct": 3.2
     },
     {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
-      "investedPct": 3.06
+      "investedPct": 2.96
     },
     {
       "ticker": "CAKE.US",
       "name": "The Cheesecake Factory Inc",
-      "investedPct": 3
+      "investedPct": 2.9
     },
     {
       "ticker": "EXEL",
       "name": "Exelixis Inc",
-      "investedPct": 2.63
+      "investedPct": 2.55
     },
     {
       "ticker": "YOU",
       "name": "Clear Secure Inc",
-      "investedPct": 2.51
+      "investedPct": 2.43
     },
     {
       "ticker": "LSCC",
       "name": "Lattice Semiconductor Corp",
-      "investedPct": 2.44
+      "investedPct": 2.37
     },
     {
       "ticker": "CPAY",
       "name": "Corpay Inc",
-      "investedPct": 2.14
+      "investedPct": 2.07
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet Inc Class A",
-      "investedPct": 2.14
+      "investedPct": 2.07
     },
     {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Co Ltd - ADR",
-      "investedPct": 1.95
+      "investedPct": 1.88
     },
     {
       "ticker": "SNDK",
       "name": "Sandisk Corp/DE",
-      "investedPct": 1.94
+      "investedPct": 1.88
     },
     {
       "ticker": "NFLX",
       "name": "Netflix, Inc.",
-      "investedPct": 1.84
+      "investedPct": 1.78
     },
     {
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
-      "investedPct": 1.84
+      "investedPct": 1.78
     },
     {
       "ticker": "AVGO",
       "name": "Broadcom Inc",
-      "investedPct": 0.73
+      "investedPct": 0.71
     },
     {
       "ticker": "BE",
       "name": "Bloom Energy Corp",
-      "investedPct": 0.65
+      "investedPct": 0.63
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "investedPct": 0.46
+      "investedPct": 0.44
     }
   ],
   "diagnostics": {
