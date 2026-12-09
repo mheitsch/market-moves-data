@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T16:10:03.057Z",
+  "generatedAt": "2026-12-09T18:39:30.417Z",
   "username": "MrMagoon",
-  "ytd": 41.63,
-  "ytdFormatted": "41.63%",
+  "ytd": 38.97,
+  "ytdFormatted": "38.97%",
   "positionCount": 27,
   "tickers": [
     "ONC",
@@ -13,8 +13,8 @@
     "LAES",
     "REGN",
     "GCT",
-    "ELF",
     "PCOR",
+    "ELF",
     "VEON",
     "AMD",
     "APP",
@@ -25,8 +25,8 @@
     "LSCC",
     "CPAY",
     "GOOGL",
-    "TSM",
     "SNDK",
+    "TSM",
     "NFLX",
     "MU",
     "AVGO",
@@ -75,13 +75,13 @@
       "investedPct": 3.67
     },
     {
-      "ticker": "ELF",
-      "name": "elf Beauty Inc",
+      "ticker": "PCOR",
+      "name": "Procore Technologies Inc.",
       "investedPct": 3.61
     },
     {
-      "ticker": "PCOR",
-      "name": "Procore Technologies Inc.",
+      "ticker": "ELF",
+      "name": "elf Beauty Inc",
       "investedPct": 3.61
     },
     {
@@ -135,13 +135,13 @@
       "investedPct": 2.07
     },
     {
-      "ticker": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Co Ltd - ADR",
+      "ticker": "SNDK",
+      "name": "Sandisk Corp/DE",
       "investedPct": 1.88
     },
     {
-      "ticker": "SNDK",
-      "name": "Sandisk Corp/DE",
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Co Ltd - ADR",
       "investedPct": 1.88
     },
     {
