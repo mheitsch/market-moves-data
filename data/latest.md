@@ -1,7 +1,7 @@
 # eToro snapshot
 
-Generated: 2026-12-09T18:39:30.417Z
-YTD: 38.97%
+Generated: 2026-12-10T20:31:11.883Z
+YTD: 44.94%
 Positions: 27
 
 | Ticker | Name | Invested % |
@@ -14,8 +14,8 @@ Positions: 27
 | LAES | Sealsq Corp | 5.37 |
 | REGN | Regeneron Pharmaceuticals Inc | 4.96 |
 | GCT | GigaCloud Technology Inc | 3.67 |
-| PCOR | Procore Technologies Inc. | 3.61 |
 | ELF | elf Beauty Inc | 3.61 |
+| PCOR | Procore Technologies Inc. | 3.61 |
 | VEON | VEON Ltd | 3.37 |
 | AMD | Advanced Micro Devices Inc | 3.28 |
 | APP | Applovin Corp | 3.2 |
@@ -26,8 +26,8 @@ Positions: 27
 | LSCC | Lattice Semiconductor Corp | 2.37 |
 | CPAY | Corpay Inc | 2.07 |
 | GOOGL | Alphabet Inc Class A | 2.07 |
-| SNDK | Sandisk Corp/DE | 1.88 |
 | TSM | Taiwan Semiconductor Manufacturing Co Ltd - ADR | 1.88 |
+| SNDK | Sandisk Corp/DE | 1.88 |
 | NFLX | Netflix, Inc. | 1.78 |
 | MU | Micron Technology, Inc. | 1.78 |
 | AVGO | Broadcom Inc | 0.71 |
