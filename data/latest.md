@@ -1,6 +1,6 @@
 # eToro snapshot
 
-Generated: 2026-12-12T20:21:44.662Z
+Generated: 2026-12-13T19:41:02.643Z
 YTD: 40.49%
 Positions: 27
 
