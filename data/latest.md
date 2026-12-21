@@ -1,8 +1,8 @@
 # eToro snapshot
 
-Generated: 2026-12-20T10:32:50.523Z
+Generated: 2026-12-21T12:32:49.885Z
 YTD: 47.28%
-Positions: 27
+Positions: 28
 
 | Ticker | Name | Invested % |
 |---|---|---|
@@ -32,6 +32,7 @@ Positions: 27
 | MU | Micron Technology, Inc. | 1.78 |
 | AVGO | Broadcom Inc | 0.71 |
 | BE | Bloom Energy Corp | 0.63 |
+| ANT | Anthropic, PBC | 0.59 |
 | NVDA | NVIDIA Corporation | 0.44 |
 
 ## Endpoint status
@@ -40,4 +41,4 @@ Positions: 27
 - `/user-info/people/MrMagoon/portfolio/live` -> 200
 - `/market-data/instruments` -> 200
 - `symbolSerialization` -> comma
-- `symbolsResolved` -> 27/27
+- `symbolsResolved` -> 28/28

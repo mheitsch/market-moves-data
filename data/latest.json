@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T10:32:50.523Z",
+  "generatedAt": "2026-12-21T12:32:49.885Z",
   "username": "MrMagoon",
   "ytd": 47.28,
   "ytdFormatted": "47.28%",
-  "positionCount": 27,
+  "positionCount": 28,
   "tickers": [
     "ONC",
     "AMZN",
@@ -31,6 +31,7 @@
     "MU",
     "AVGO",
     "BE",
+    "ANT",
     "NVDA"
   ],
   "positions": [
@@ -165,6 +166,11 @@
       "investedPct": 0.63
     },
     {
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "investedPct": 0.59
+    },
+    {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
       "investedPct": 0.44
@@ -175,6 +181,6 @@
     "/user-info/people/MrMagoon/portfolio/live": 200,
     "/market-data/instruments": 200,
     "symbolSerialization": "comma",
-    "symbolsResolved": "27/27"
+    "symbolsResolved": "28/28"
   }
 }
