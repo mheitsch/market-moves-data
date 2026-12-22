@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T12:32:49.885Z",
+  "generatedAt": "2026-12-22T12:22:25.242Z",
   "username": "MrMagoon",
-  "ytd": 47.28,
-  "ytdFormatted": "47.28%",
+  "ytd": 45.92,
+  "ytdFormatted": "45.92%",
   "positionCount": 28,
   "tickers": [
     "ONC",
@@ -13,8 +13,8 @@
     "LAES",
     "REGN",
     "GCT",
-    "ELF",
     "PCOR",
+    "ELF",
     "VEON",
     "AMD",
     "APP",
@@ -76,13 +76,13 @@
       "investedPct": 3.67
     },
     {
-      "ticker": "ELF",
-      "name": "elf Beauty Inc",
+      "ticker": "PCOR",
+      "name": "Procore Technologies Inc.",
       "investedPct": 3.61
     },
     {
-      "ticker": "PCOR",
-      "name": "Procore Technologies Inc.",
+      "ticker": "ELF",
+      "name": "elf Beauty Inc",
       "investedPct": 3.61
     },
     {
