@@ -1,6 +1,6 @@
 # eToro snapshot
 
-Generated: 2026-12-22T12:22:25.242Z
+Generated: 2026-12-23T11:57:58.939Z
 YTD: 45.92%
 Positions: 28
 
@@ -22,12 +22,12 @@ Positions: 28
 | PANW | Palo Alto Networks | 2.96 |
 | CAKE.US | The Cheesecake Factory Inc | 2.9 |
 | EXEL | Exelixis Inc | 2.55 |
-| YOU | Clear Secure Inc | 2.43 |
+| YOU | Clear Secure Inc | 2.42 |
 | LSCC | Lattice Semiconductor Corp | 2.37 |
 | CPAY | Corpay Inc | 2.07 |
 | GOOGL | Alphabet Inc Class A | 2.07 |
-| TSM | Taiwan Semiconductor Manufacturing Co Ltd - ADR | 1.88 |
 | SNDK | Sandisk Corp/DE | 1.88 |
+| TSM | Taiwan Semiconductor Manufacturing Co Ltd - ADR | 1.88 |
 | NFLX | Netflix, Inc. | 1.78 |
 | MU | Micron Technology, Inc. | 1.78 |
 | AVGO | Broadcom Inc | 0.71 |
