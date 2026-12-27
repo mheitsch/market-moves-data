@@ -1,7 +1,7 @@
 # eToro snapshot
 
-Generated: 2026-12-26T11:24:45.356Z
-YTD: 43.95%
+Generated: 2026-12-27T11:33:24.978Z
+YTD: 2.30%
 Positions: 28
 
 | Ticker | Name | Invested % |
@@ -26,8 +26,8 @@ Positions: 28
 | LSCC | Lattice Semiconductor Corp | 2.37 |
 | CPAY | Corpay Inc | 2.07 |
 | GOOGL | Alphabet Inc Class A | 2.07 |
-| TSM | Taiwan Semiconductor Manufacturing Co Ltd - ADR | 1.88 |
 | SNDK | Sandisk Corp/DE | 1.88 |
+| TSM | Taiwan Semiconductor Manufacturing Co Ltd - ADR | 1.88 |
 | NFLX | Netflix, Inc. | 1.78 |
 | MU | Micron Technology, Inc. | 1.78 |
 | AVGO | Broadcom Inc | 0.71 |
