@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T13:51:42.306Z",
+  "generatedAt": "2026-12-29T13:15:50.007Z",
   "username": "MrMagoon",
-  "ytd": 43.95,
-  "ytdFormatted": "43.95%",
+  "ytd": 42.9,
+  "ytdFormatted": "42.90%",
   "positionCount": 28,
   "tickers": [
     "ONC",
@@ -13,8 +13,8 @@
     "LAES",
     "REGN",
     "GCT",
-    "ELF",
     "PCOR",
+    "ELF",
     "VEON",
     "AMD",
     "APP",
@@ -25,13 +25,13 @@
     "LSCC",
     "CPAY",
     "GOOGL",
-    "TSM",
     "SNDK",
+    "TSM",
     "NFLX",
     "MU",
-    "AVGO",
     "BE",
     "ANT",
+    "AVGO",
     "NVDA"
   ],
   "positions": [
@@ -76,13 +76,13 @@
       "investedPct": 3.67
     },
     {
-      "ticker": "ELF",
-      "name": "elf Beauty Inc",
+      "ticker": "PCOR",
+      "name": "Procore Technologies Inc.",
       "investedPct": 3.61
     },
     {
-      "ticker": "PCOR",
-      "name": "Procore Technologies Inc.",
+      "ticker": "ELF",
+      "name": "elf Beauty Inc",
       "investedPct": 3.61
     },
     {
@@ -136,13 +136,13 @@
       "investedPct": 2.07
     },
     {
-      "ticker": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Co Ltd - ADR",
+      "ticker": "SNDK",
+      "name": "Sandisk Corp/DE",
       "investedPct": 1.88
     },
     {
-      "ticker": "SNDK",
-      "name": "Sandisk Corp/DE",
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Co Ltd - ADR",
       "investedPct": 1.88
     },
     {
@@ -156,19 +156,19 @@
       "investedPct": 1.78
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc",
-      "investedPct": 0.71
-    },
-    {
       "ticker": "BE",
       "name": "Bloom Energy Corp",
-      "investedPct": 0.63
+      "investedPct": 1.22
     },
     {
       "ticker": "ANT",
       "name": "Anthropic, PBC",
-      "investedPct": 0.59
+      "investedPct": 1.18
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc",
+      "investedPct": 0.71
     },
     {
       "ticker": "NVDA",
