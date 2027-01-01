@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T12:50:59.622Z",
+  "generatedAt": "2027-01-01T13:22:22.160Z",
   "username": "MrMagoon",
-  "ytd": 41.77,
-  "ytdFormatted": "41.77%",
+  "ytd": null,
+  "ytdFormatted": null,
   "positionCount": 28,
   "tickers": [
     "ONC",
@@ -13,8 +13,8 @@
     "LAES",
     "REGN",
     "GCT",
-    "PCOR",
     "ELF",
+    "PCOR",
     "VEON",
     "AMD",
     "APP",
@@ -25,8 +25,8 @@
     "LSCC",
     "CPAY",
     "GOOGL",
-    "SNDK",
     "TSM",
+    "SNDK",
     "NFLX",
     "MU",
     "BE",
@@ -43,7 +43,7 @@
     {
       "ticker": "AMZN",
       "name": "Amazon.com Inc",
-      "investedPct": 6.57
+      "investedPct": 6.56
     },
     {
       "ticker": "PLMR",
@@ -76,13 +76,13 @@
       "investedPct": 3.67
     },
     {
-      "ticker": "PCOR",
-      "name": "Procore Technologies Inc.",
+      "ticker": "ELF",
+      "name": "elf Beauty Inc",
       "investedPct": 3.61
     },
     {
-      "ticker": "ELF",
-      "name": "elf Beauty Inc",
+      "ticker": "PCOR",
+      "name": "Procore Technologies Inc.",
       "investedPct": 3.61
     },
     {
@@ -113,7 +113,7 @@
     {
       "ticker": "EXEL",
       "name": "Exelixis Inc",
-      "investedPct": 2.55
+      "investedPct": 2.54
     },
     {
       "ticker": "YOU",
@@ -123,7 +123,7 @@
     {
       "ticker": "LSCC",
       "name": "Lattice Semiconductor Corp",
-      "investedPct": 2.37
+      "investedPct": 2.36
     },
     {
       "ticker": "CPAY",
@@ -136,14 +136,14 @@
       "investedPct": 2.07
     },
     {
-      "ticker": "SNDK",
-      "name": "Sandisk Corp/DE",
-      "investedPct": 1.88
-    },
-    {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor Manufacturing Co Ltd - ADR",
       "investedPct": 1.88
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corp/DE",
+      "investedPct": 1.87
     },
     {
       "ticker": "NFLX",
